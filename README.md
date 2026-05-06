@@ -55,9 +55,3 @@ Backend:
 cd api-test
 ./mvnw test
 ```
-
-## Observacoes para publicar
-
-- Mantenha apenas `.env.example` no repositorio.
-- Antes de criar o commit unico na raiz, remova os repositorios Git internos (`api-test/.git`, `interface-test/.git`, `rpa-test/.git`) para que as pastas sejam versionadas como codigo normal, nao como submodulos.
-- A pasta `.git` da raiz precisa ser um repositorio Git valido. Se ela estiver vazia ou corrompida, recrie com `git init` antes de adicionar os arquivos.
