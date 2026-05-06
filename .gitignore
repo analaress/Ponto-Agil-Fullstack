@@ -1,0 +1,34 @@
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+target/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr

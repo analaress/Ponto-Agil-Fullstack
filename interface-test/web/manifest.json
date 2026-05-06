@@ -1,0 +1,13 @@
+{
+  "name": "Teste Ponto",
+  "short_name": "Ponto",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#244C5A",
+  "description": "Frontend Flutter para registro de jornadas.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": []
+}
+
